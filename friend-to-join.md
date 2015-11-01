@@ -1,0 +1,1 @@
+This is for friend to join page
